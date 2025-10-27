@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  padding: 2rem;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  margin-bottom: 10px;
+}
+
+.card-header h3 {
+  font-size: 18px;
+  color: #2e3a59;
+  margin-bottom: 5px;
+}
+
+.card-header span {
+  color: #6a6a6a;
+  font-size: 14px;
+}
+
+.card-body {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.card-btn {
+  background: linear-gradient(45deg, #7b1fa2, #512da8);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card-btn:hover {
+  background: linear-gradient(45deg, #512da8, #311b92);
+}
